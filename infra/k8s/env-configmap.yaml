@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-88bc09a08a5f4987b79a4c773df3c3fb-deployment-738e66ae-b0cd-4b89-8700-c91f24d22f11
+  namespace: apps-dev
+data:
+    REQUEST_ID_TYPE: "uuid"
+    REQUEST_ID_HEADER_NAME: "X-Request-ID"
+    REQUEST_ID_CUSTOM_PROFILE: '{"prefix":"xxxxxxxxxxxxxxxxxx_","suffix":"","format":"uuid"}'
+    REQUEST_LOG_METHOD: "True"
+    REQUEST_LOG_STATUS: "True"
+    REQUEST_LOG_HEADERS: "False"
+    REQUEST_LOG_BODY: "False"
+    REQUEST_LOG_URL: "True"
+    REQUEST_LOG_RESPONSE_TIME: "True"
+    REQUEST_LOG_QUERY_PARAMS: "False"
